@@ -1,0 +1,11 @@
+C:\Users\wgpmq\Desktop\wpf_v6\bin\Debug\pr16_v6_Arina.exe
+C:\Users\wgpmq\Desktop\wpf_v6\bin\Debug\pr16_v6_Arina.pdb
+C:\Users\wgpmq\Desktop\wpf_v6\obj\Debug\pr16_v6_Arina.csproj.AssemblyReference.cache
+C:\Users\wgpmq\Desktop\wpf_v6\obj\Debug\MainWindow.baml
+C:\Users\wgpmq\Desktop\wpf_v6\obj\Debug\MainWindow.g.cs
+C:\Users\wgpmq\Desktop\wpf_v6\obj\Debug\App.g.cs
+C:\Users\wgpmq\Desktop\wpf_v6\obj\Debug\pr16_v6_Arina_MarkupCompile.cache
+C:\Users\wgpmq\Desktop\wpf_v6\obj\Debug\pr16_v6_Arina.g.resources
+C:\Users\wgpmq\Desktop\wpf_v6\obj\Debug\pr16_v6_Arina.csproj.CoreCompileInputs.cache
+C:\Users\wgpmq\Desktop\wpf_v6\obj\Debug\pr16_v6_Arina.exe
+C:\Users\wgpmq\Desktop\wpf_v6\obj\Debug\pr16_v6_Arina.pdb
